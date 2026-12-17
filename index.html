@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Hernan Mendez — Architecture and visual archive">
+  <title>Hernan Mendez — Architecture & Visual Archive</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="home" class="home" aria-label="Home">
+    <img class="home__image" src="images/cover.svg" alt="Cover image — replace with an architectural photograph">
+    <div class="home__caption">
+      <span>HERNAN MENDEZ</span>
+      <span>ARCHITECTURE / VISUAL ARCHIVE</span>
+    </div>
+    <button class="menu-toggle menu-toggle--home" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </main>
+
+  <section id="menu" class="menu-view" aria-hidden="true">
+    <header class="site-header">
+      <button class="close-menu" aria-label="Close menu">×</button>
+      <a class="wordmark" href="#home"><span>HERNAN</span> MENDEZ</a>
+    </header>
+    <nav class="category-grid" aria-label="Main navigation">
+      <a href="#projects" data-category="projects">PROJECTS</a>
+      <a href="#renders" data-category="renders">RENDERS</a>
+      <a href="#digital-art" data-category="digital-art">DIGITAL ART</a>
+      <a href="#photography" data-category="photography">PHOTOGRAPHY</a>
+      <a href="#about" data-category="about">ABOUT</a>
+      <a href="mailto:hello@hernanmendez.com">CONTACT</a>
+    </nav>
+  </section>
+
+  <section id="archive" class="archive-view" aria-hidden="true">
+    <header class="site-header">
+      <button class="back-menu" aria-label="Back to menu">☰</button>
+      <a class="wordmark" href="#home"><span>HERNAN</span> MENDEZ</a>
+    </header>
+    <div class="archive-heading">
+      <span id="archive-title">PROJECTS</span>
+      <span id="archive-count"></span>
+    </div>
+    <div id="project-grid" class="project-grid"></div>
+  </section>
+
+  <section id="detail" class="detail-view" aria-hidden="true">
+    <header class="detail-header">
+      <div>
+        <div id="detail-number" class="detail-number"></div>
+        <div id="detail-title" class="detail-title"></div>
+      </div>
+      <button class="close-detail" aria-label="Close project">×</button>
+    </header>
+    <div class="detail-stage">
+      <button class="gallery-arrow gallery-arrow--prev" aria-label="Previous image">‹</button>
+      <img id="detail-image" src="" alt="">
+      <button class="gallery-arrow gallery-arrow--next" aria-label="Next image">›</button>
+    </div>
+    <div class="detail-controls">
+      <span id="image-counter">1/3</span>
+      <button id="info-toggle" aria-expanded="false">↓ Info</button>
+      <button id="plans-toggle" aria-expanded="false">Plans</button>
+    </div>
+    <div id="detail-info" class="detail-info" hidden>
+      <p id="detail-description"></p>
+      <dl id="detail-metadata"></dl>
+    </div>
+    <div id="detail-plans" class="detail-plans" hidden>
+      <div class="plans-heading">PLANS</div>
+      <div id="plans-list"></div>
+    </div>
+  </section>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
